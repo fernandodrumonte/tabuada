@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Tabuada Interativo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Gerador de Tabuada Interativo</h1>
+
+    <form id="formulario" novalidate>
+      <label for="numero">Digite um número entre 1 e 10:</label>
+      <div class="entrada">
+        <input type="number" id="numero" min="1" max="10" step="1">
+        <button type="submit">Gerar tabuada</button>
+      </div>
+    </form>
+
+    <p id="mensagem" role="alert"></p>
+    <h2 id="titulo"></h2>
+    <ul id="tabuada"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
